@@ -1,3 +1,7 @@
+# All OSes
+## It doesnt launch
+Check if you are using java [11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot) or [1.8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) to launch the installer\
+16 and 15 is not supported because it contains some changes that break (insta crash) the code
 # MacOS
 ## I Cant run the installer what to do?
 Download [this](https://cdn.discordapp.com/attachments/780206481596350486/848616117878784010/SkyClient_Mac_Install.zip) (sh script made by nad#7811) then do what the instruction says
