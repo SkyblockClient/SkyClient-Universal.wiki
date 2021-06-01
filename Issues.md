@@ -1,5 +1,5 @@
 # All OSes
-## It doesnt launch
+## It doesnt launch / Crashes on launch
 Check if you are using java [11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot) or [1.8](https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot) to launch the installer\
 16 and 15 is not supported because it contains some changes that break (insta crash) the code
 # MacOS
