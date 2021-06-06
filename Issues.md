@@ -15,3 +15,5 @@ chmod +x ./install.sh
 
 Finally do ./install.sh
 ```
+### What is "New Terminal"/"New Terminal at Folder"
+![there should be image here](https://cdn.discordapp.com/attachments/780206481596350486/851082377551151144/Screenshot_2021-05-30_at_19.png)
