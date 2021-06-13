@@ -6,14 +6,19 @@ Check if you are using java [11](https://adoptopenjdk.net/?variant=openjdk11&jvm
 ## I Cant run the installer what to do?
 Download [this](https://cdn.discordapp.com/attachments/780206481596350486/848616117878784010/SkyClient_Mac_Install.zip) (sh script made by nad#7811) then do what the instruction says
 ```
-Download the following SkyClient_Mac_Install.zip with the shell script inside. Put it on your desktop and extract it.
-
+Download the following SkyClient_Mac_Install.zip with the shell script inside.
+Put it on your desktop and double click it to extract it.
+Now it should be a folder.
 Next right click on the folder and click New Terminal at Folder
-
+If you can't find this option under any of the dropdowns, then
+      1. open terminal: do "cmd + space" and search terminal in spotlight
+      2. type "cd Desktop/Skyclient_Mac_Install" without the quotes. This will
+         put you inside the folder you extracted.
+      3. continue down below.
 Then do:
 chmod +x ./install.sh
-
-Finally do ./install.sh
+Finally do:
+./install.sh
 ```
 ### What is "New Terminal"/"New Terminal at Folder"
 ![there should be image here](https://cdn.discordapp.com/attachments/780206481596350486/851082377551151144/Screenshot_2021-05-30_at_19.png)
