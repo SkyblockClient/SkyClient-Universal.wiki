@@ -27,4 +27,4 @@ Finally do:
 2. Select the “Keyboard Shortcuts” tab and click on “Services” from the left menu
 3. Scroll on the right until you see “New Terminal at Folder” and check the box next to it to enable the feature
 4. Close out of System Preferences\
-![there should be image here](https://cdn.osxdaily.com/wp-content/uploads/2011/12/new-terminal-at-folder-setting.jpg)
+![there should be image here](https://cdn.discordapp.com/attachments/797159918716190830/856919489608941568/Screen_Shot_2021-06-22_at_11.30.49.png)
