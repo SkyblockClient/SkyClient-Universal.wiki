@@ -21,7 +21,7 @@ Finally do:
 ./install.sh
 Make sure to follow the steps in Terminal and keep it open.
 ```
-<iframe width="704" height="440" src="https://www.youtube.com/embed/WyQJS5qOueU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+FOR VIDEO INSTRUCTIONS, WATCH THIS VIDEO: https://www.youtube.com/embed/WyQJS5qOueU
 
 ### What is "New Terminal"/"New Terminal at Folder"
 ![there should be image here](https://cdn.discordapp.com/attachments/780206481596350486/851082377551151144/Screenshot_2021-05-30_at_19.png)
