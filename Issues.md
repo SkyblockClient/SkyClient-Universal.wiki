@@ -5,7 +5,7 @@ Check if you are using java [11](https://adoptopenjdk.net/?variant=openjdk11&jvm
 # MacOS
 ## I Cant run the installer what to do?
 
-FOR VIDEO INSTRUCTIONS, WATCH THIS VIDEO: https://www.youtube.com/embed/WyQJS5qOueU
+__**FOR VIDEO INSTRUCTIONS, WATCH THIS VIDEO: https://www.youtube.com/embed/WyQJS5qOueU**__
 
 Download [this zip file](https://cdn.discordapp.com/attachments/780206481596350486/848616117878784010/SkyClient_Mac_Install.zip) (sh script made by nad#7811) then do what the instruction says
 ```
